@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Wattbell">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10131a"/>
+      <stop offset="1" stop-color="#1a2030"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5ec8ff"/>
+      <stop offset="1" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <circle cx="146" cy="150" r="78" fill="#0b0d12"/>
+  <circle cx="146" cy="150" r="74" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="16"/>
+  <circle cx="146" cy="150" r="74" fill="none" stroke="url(#ring)" stroke-width="16" stroke-linecap="round" stroke-dasharray="289 464.8" transform="rotate(-90 146 150)"/>
+  <path d="M153 111 L125 154 H144 L136 190 L168 143 H149 Z" fill="#5ec8ff"/>
+  <text x="258" y="162" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="86" font-weight="700" fill="#ffffff">Wattbell</text>
+  <text x="262" y="211" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="25" fill="#aab3c5">Battery levels for your wireless gear, right on the taskbar.</text>
+</svg>
